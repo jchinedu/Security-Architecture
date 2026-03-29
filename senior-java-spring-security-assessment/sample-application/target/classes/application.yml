@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+security:
+  jwt:
+    secret: "my-super-secret-key-for-hs256-token-signing-123456"
+    expiration-millis: 3600000
+    token-prefix: "Bearer "
+    header-name: "Authorization"

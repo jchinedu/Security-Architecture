@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "security.jwt",
+      "type": "com.example.security.config.SecurityStarterProperties",
+      "sourceType": "com.example.security.config.SecurityStarterProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "security.jwt.expiration-millis",
+      "type": "java.lang.Long",
+      "sourceType": "com.example.security.config.SecurityStarterProperties"
+    },
+    {
+      "name": "security.jwt.header-name",
+      "type": "java.lang.String",
+      "sourceType": "com.example.security.config.SecurityStarterProperties"
+    },
+    {
+      "name": "security.jwt.secret",
+      "type": "java.lang.String",
+      "sourceType": "com.example.security.config.SecurityStarterProperties"
+    },
+    {
+      "name": "security.jwt.token-prefix",
+      "type": "java.lang.String",
+      "sourceType": "com.example.security.config.SecurityStarterProperties"
+    }
+  ],
+  "hints": []
+}
